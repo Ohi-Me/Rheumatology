@@ -1,0 +1,9 @@
+# Raw datasets and processed arrays are not redistributed (see DATA.md)
+data/
+proc/
+proc224/
+logs/
+*.npy
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
