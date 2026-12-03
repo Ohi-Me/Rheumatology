@@ -45,3 +45,6 @@ run python scripts/16_res_eval.py
 
 # 8. Figures
 run python scripts/17_figures.py
+
+# 9. Sensitivity analysis: patients with RA only
+run python scripts/21_ra_only.py

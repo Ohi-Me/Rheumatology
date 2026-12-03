@@ -35,6 +35,7 @@ Full numerical results are in `results/*.md`; figures are in `results/fig/`.
 | 8 | `13_w600_noise.py`, `14_instability.py` | External replication in RAM-W600; label-instability analysis |
 | 9 | `15_hmm.py` | Latent-trajectory model, posterior progression reference and trial sample-size simulation |
 | 10 | `16_res_eval.py`, `17_figures.py` | 128 vs 224 px comparison; figures |
+| 11 | `21_ra_only.py` | Sensitivity analysis restricted to patients with RA |
 
 ## Running
 
