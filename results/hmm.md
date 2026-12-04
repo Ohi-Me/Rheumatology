@@ -20,7 +20,7 @@ M3 misclassification matrix (rows = true grade, columns = label):
 | 3 | 0.061 | 0.113 | 0.235 | 0.591 | 0.000 |
 | 5 | 0.092 | 0.028 | 0.014 | 0.012 | 0.854 |
 
-M3 bootstrap (40 refits): progression rate 0.0349 (0.0240-0.0432); repair rate 0.0721 (0.0389-0.1005); misclassification 13.2% (11.8-17.1%).
+M3 bootstrap (200 refits): progression rate 0.0349 (0.0229-0.0455); repair rate 0.0721 (0.0318-0.1043); misclassification 13.2% (11.7-17.2%).
 
 Posterior probability of true progression (M3): labelled increases 0.217, labelled decreases 0.012, unchanged 0.014. Expected true progression events 372 vs 1172 labelled increases (32%). Spearman(p_true_up, years) 0.432.
 
@@ -42,7 +42,7 @@ M3 misclassification matrix (rows = true grade, columns = label):
 | 3 | 0.052 | 0.032 | 0.158 | 0.695 | 0.064 |
 | 4 | 0.014 | 0.000 | 0.000 | 0.005 | 0.981 |
 
-M3 bootstrap (40 refits): progression rate 0.0178 (0.0081-0.0265); repair rate 0.0578 (0.0273-0.0858); misclassification 9.0% (7.7-11.2%).
+M3 bootstrap (200 refits): progression rate 0.0178 (0.0106-0.0263); repair rate 0.0578 (0.0212-0.0908); misclassification 9.0% (7.6-11.1%).
 
 Posterior probability of true progression (M3): labelled increases 0.192, labelled decreases 0.004, unchanged 0.005. Expected true progression events 186 vs 759 labelled increases (25%). Spearman(p_true_up, years) 0.416.
 
@@ -64,7 +64,7 @@ M3 misclassification matrix (rows = true grade, columns = label):
 | 3 | 0.216 | 0.000 | 0.267 | 0.518 | 0.000 |
 | 5 | 0.000 | 0.000 | 0.000 | 0.000 | 1.000 |
 
-M3 bootstrap (40 refits): progression rate 0.0115 (0.0029-0.0228); repair rate 0.0792 (0.0148-0.1643); misclassification 6.5% (4.6-8.9%).
+M3 bootstrap (200 refits): progression rate 0.0115 (0.0024-0.0219); repair rate 0.0792 (0.0000-0.1914); misclassification 6.5% (4.5-9.5%).
 
 Posterior probability of true progression (M3): labelled increases 0.196, labelled decreases 0.003, unchanged 0.006. Expected true progression events 35 vs 112 labelled increases (31%). Spearman(p_true_up, years) 0.398.
 

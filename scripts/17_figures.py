@@ -1,4 +1,4 @@
-"""Manuscript figures. Reads proc/pairs.csv, results/hmm_posterior.csv, results/hmm.md and the 5-fold CV predictions
+"""Figures. Reads proc/pairs.csv, results/hmm_posterior.csv, results/hmm.md and the 5-fold CV predictions
 (results/runs/cv{k}_CS|PR, results_probe/runs/cv{k}_AS[_r224]). Writes results/fig/Fig1-Fig4 (.png 300 dpi and .pdf)."""
 import os, re, numpy as np, pandas as pd
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
@@ -43,7 +43,7 @@ for k, (sec, t) in enumerate((("## H1200 BE", "H1200 BE"), ("## H1200 JSN", "H12
     for i in range(len(lv)):
         for j in range(len(lv)): ax[k].text(j, i, f"{E[i, j]:.2f}", ha="center", va="center", fontsize=6, color="w" if E[i, j] > 0.5 else "k")
     ax[k].set_xticks(range(len(lv)), lv); ax[k].set_yticks(range(len(lv)), lv); ax[k].set_xlabel("Labelled grade"); ax[k].set_ylabel("Latent true grade")
-    ax[k].set_title(f"{t}: reader misclassification", fontsize=8); panel(ax[k], "AB"[k])
+    ax[k].set_title(f"{t}: label misclassification", fontsize=8); panel(ax[k], "AB"[k])
 cats = [("Decrease", lambda d: d.s1 < d.s0, C["down"]), ("Unchanged", lambda d: d.s1 == d.s0, C["nc"]), ("Increase", lambda d: d.s1 > d.s0, C["up"])]
 for j, (cn, f, col) in enumerate(cats):
     v = [H[(H.ds == ds) & (H.task == t)].pipe(lambda d: d[f(d)].p_true_up.mean()) for ds, t in (("H1200", "BE"), ("H1200", "JSN"), ("W600", "BE"))]
